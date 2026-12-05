@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:07:08Z",
+  "generatedAt": "2026-12-05T03:45:02Z",
   "source": {
     "owner": "Erlikx",
     "repo": "Builder-Morphe",
@@ -386,11 +386,25 @@
       "repo": "morphe-patches",
       "label": "🔥 hxreborn",
       "repoUrl": "https://github.com/hxreborn/morphe-patches",
-      "latestTag": "v1.98.0-dev.1",
-      "latestPublishedAt": "2026-12-04T19:31:54Z",
-      "latestUrl": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0-dev.1",
-      "changelog": "## [1.98.0-dev.1](https://github.com/hxreborn/morphe-patches/compare/v1.97.0...v1.98.0-dev.1) (2026-12-04)\n\n### Bug Fixes\n\n* **atvTools - Unlock premium:** match native targets by version code ([d55015a](https://github.com/hxreborn/morphe-patches/commit/d55015a05616898a30cbbe909a0fee5a9f4fd6cb))\n* **Pydroid 3 - Unlock premium:** restore installs from repository plugin ([042a7d9](https://github.com/hxreborn/morphe-patches/commit/042a7d9c8ef15ffe123034bba30b049a42b66099)), closes [#1272](https://github.com/hxreborn/morphe-patches/issues/1272)\n* **X-plore File Manager - GmsCore support:** copy to chosen Drive folder ([eafdc71](https://github.com/hxreborn/morphe-patches/commit/eafdc71da640d0c360c0e6bcfb3a6c6bff18e3f3))\n* **X-plore File Manager - Unlock premium:** fix WebDAV folders and moves ([9c76172](https://github.com/hxreborn/morphe-patches/commit/9c761726d8e3b25ece9809d9c50f33e0ec6f5b93))\n\n### New Features\n\n* **AliExpress - Collect daily coins:** claim browse and campaign coins ([391f65b](https://github.com/hxreborn/morphe-patches/commit/391f65b24c8e3545947777dcf7d95c3b602abcb3))\n* **AliExpress - Collect daily coins:** complete surprise item tasks ([88d64dc](https://github.com/hxreborn/morphe-patches/commit/88d64dce01dcd2c566e57301d028efa2b15abd1d))\n* **Shared - Floating navigation bar:** add glass lens on press ([648b6e4](https://github.com/hxreborn/morphe-patches/commit/648b6e4b8b8ca62c74de6a2b3063d4db933ed13b)), closes [#1308](https://github.com/hxreborn/morphe-patches/issues/1308)\n* **Shared - Floating navigation bar:** lower default blur and opacity ([5576c37](https://github.com/hxreborn/morphe-patches/commit/5576c372902ad5d2aa4c082416becfda547fe806))\n* **Shared - Floating navigation bar:** spring-animate the tab highlight ([c639ab4](https://github.com/hxreborn/morphe-patches/commit/c639ab4e7866ca8c62108e9d2c65e55760cdd1cf)), closes [#1308](https://github.com/hxreborn/morphe-patches/issues/1308)\n",
+      "latestTag": "v1.98.0-dev.3",
+      "latestPublishedAt": "2026-12-04T22:49:49Z",
+      "latestUrl": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0-dev.3",
+      "changelog": "## [1.98.0-dev.3](https://github.com/hxreborn/morphe-patches/compare/v1.98.0-dev.2...v1.98.0-dev.3) (2026-12-04)\n\n### Bug Fixes\n\n* **Shared - Floating navigation bar:** match app menu switch style ([61f159c](https://github.com/hxreborn/morphe-patches/commit/61f159c829a3f38e61bc3cf7c9701a4381615149))\n* **Shared - Floating navigation bar:** require swipe for drag switching ([12d1901](https://github.com/hxreborn/morphe-patches/commit/12d19017204b63577bdb835f149b4a5a7948952f)), closes [#1315](https://github.com/hxreborn/morphe-patches/issues/1315)\n",
       "history": [
+        {
+          "tag": "v1.98.0-dev.2",
+          "publishedAt": "2026-12-04T22:25:22Z",
+          "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0-dev.2",
+          "changelog": "## [1.98.0-dev.2](https://github.com/hxreborn/morphe-patches/compare/v1.98.0-dev.1...v1.98.0-dev.2) (2026-12-04)\n\n### New Features\n\n* **Shared - Floating navigation bar:** add tab switching while dragging ([45474af](https://github.com/hxreborn/morphe-patches/commit/45474afadde89a66ce3e8a86b2b3025f94de9fb8))\n",
+          "prerelease": true
+        },
+        {
+          "tag": "v1.98.0-dev.1",
+          "publishedAt": "2026-12-04T19:31:54Z",
+          "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0-dev.1",
+          "changelog": "## [1.98.0-dev.1](https://github.com/hxreborn/morphe-patches/compare/v1.97.0...v1.98.0-dev.1) (2026-12-04)\n\n### Bug Fixes\n\n* **atvTools - Unlock premium:** match native targets by version code ([d55015a](https://github.com/hxreborn/morphe-patches/commit/d55015a05616898a30cbbe909a0fee5a9f4fd6cb))\n* **Pydroid 3 - Unlock premium:** restore installs from repository plugin ([042a7d9](https://github.com/hxreborn/morphe-patches/commit/042a7d9c8ef15ffe123034bba30b049a42b66099)), closes [#1272](https://github.com/hxreborn/morphe-patches/issues/1272)\n* **X-plore File Manager - GmsCore support:** copy to chosen Drive folder ([eafdc71](https://github.com/hxreborn/morphe-patches/commit/eafdc71da640d0c360c0e6bcfb3a6c6bff18e3f3))\n* **X-plore File Manager - Unlock premium:** fix WebDAV folders and moves ([9c76172](https://github.com/hxreborn/morphe-patches/commit/9c761726d8e3b25ece9809d9c50f33e0ec6f5b93))\n\n### New Features\n\n* **AliExpress - Collect daily coins:** claim browse and campaign coins ([391f65b](https://github.com/hxreborn/morphe-patches/commit/391f65b24c8e3545947777dcf7d95c3b602abcb3))\n* **AliExpress - Collect daily coins:** complete surprise item tasks ([88d64dc](https://github.com/hxreborn/morphe-patches/commit/88d64dce01dcd2c566e57301d028efa2b15abd1d))\n* **Shared - Floating navigation bar:** add glass lens on press ([648b6e4](https://github.com/hxreborn/morphe-patches/commit/648b6e4b8b8ca62c74de6a2b3063d4db933ed13b)), closes [#1308](https://github.com/hxreborn/morphe-patches/issues/1308)\n* **Shared - Floating navigation bar:** lower default blur and opacity ([5576c37](https://github.com/hxreborn/morphe-patches/commit/5576c372902ad5d2aa4c082416becfda547fe806))\n* **Shared - Floating navigation bar:** spring-animate the tab highlight ([c639ab4](https://github.com/hxreborn/morphe-patches/commit/c639ab4e7866ca8c62108e9d2c65e55760cdd1cf)), closes [#1308](https://github.com/hxreborn/morphe-patches/issues/1308)\n",
+          "prerelease": true
+        },
         {
           "tag": "v1.97.0",
           "publishedAt": "2026-12-04T07:34:59Z",
@@ -403,20 +417,6 @@
           "publishedAt": "2026-12-03T21:42:03Z",
           "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0-dev.5",
           "changelog": "## [1.97.0-dev.5](https://github.com/hxreborn/morphe-patches/compare/v1.97.0-dev.4...v1.97.0-dev.5) (2026-12-03)\n\n### Bug Fixes\n\n* **Ground News - Unlock premium:** unlock Compare Sources filters ([e1c620f](https://github.com/hxreborn/morphe-patches/commit/e1c620f4ae6e6f103599a8abc4139a99ecec2263)), closes [#1304](https://github.com/hxreborn/morphe-patches/issues/1304)\n* **Ground News:** remove `5.0.0` and `5.1.0` app targets ([90634ab](https://github.com/hxreborn/morphe-patches/commit/90634ab92bbf509478c7e9773741f49e86a40eff))\n",
-          "prerelease": true
-        },
-        {
-          "tag": "v1.97.0-dev.4",
-          "publishedAt": "2026-12-03T20:57:21Z",
-          "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0-dev.4",
-          "changelog": "## [1.97.0-dev.4](https://github.com/hxreborn/morphe-patches/compare/v1.97.0-dev.3...v1.97.0-dev.4) (2026-12-03)\n\n### Bug Fixes\n\n* **MovieBox - Unlock premium:** stop ad clip replacing titles ([5a701c9](https://github.com/hxreborn/morphe-patches/commit/5a701c96fb6eee2782e012e47017f824634f232d)), closes [#1271](https://github.com/hxreborn/morphe-patches/issues/1271)\n\n### New Features\n\n* **AliExpress - Patches menu:** add large title bar ([c8854d8](https://github.com/hxreborn/morphe-patches/commit/c8854d8e60c378b7669aefd2121a8686433af074))\n* **Duolingo - Patches menu:** add large title bar ([829ec72](https://github.com/hxreborn/morphe-patches/commit/829ec72e696899f7336c5c8270646e2cc9d37c20))\n* **Liftoff - Patches menu:** add large title bar ([e58524c](https://github.com/hxreborn/morphe-patches/commit/e58524c101b7dafdfb46d5ac9d117f5b0ea273c6))\n* **Outlook - Material 3 loading indicator:** replace loading spinners ([24837c1](https://github.com/hxreborn/morphe-patches/commit/24837c1e3a0c4d7dac497fcc28979d2585fde2d2))\n* **Outlook - Patches menu:** add large title bar ([a6bdbd3](https://github.com/hxreborn/morphe-patches/commit/a6bdbd3d48cebf401e4af88606605ee58fd20523))\n* **Photo Editor Pro - Patches menu:** add large title bar ([9053eda](https://github.com/hxreborn/morphe-patches/commit/9053edab6f67b01c11f3549fda3ca08f4fa2ceb0))\n* **TeraBox - Patches menu:** add large title bar ([893bec0](https://github.com/hxreborn/morphe-patches/commit/893bec0e5cba93e715c522fca9019026f9749d19))\n* **TradingView - Patches menu:** add large title bar ([5e02d55](https://github.com/hxreborn/morphe-patches/commit/5e02d55351403daf16ade34156c09a9c1b849363))\n* **VPN Super - Patches menu:** add large title bar ([b824ac4](https://github.com/hxreborn/morphe-patches/commit/b824ac458a2f0c680398644c54bda3de86b2015d))\n",
-          "prerelease": true
-        },
-        {
-          "tag": "v1.97.0-dev.3",
-          "publishedAt": "2026-12-03T19:46:58Z",
-          "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0-dev.3",
-          "changelog": "## [1.97.0-dev.3](https://github.com/hxreborn/morphe-patches/compare/v1.97.0-dev.2...v1.97.0-dev.3) (2026-12-03)\n\n### Bug Fixes\n\n* **AliExpress - Collect daily coins:** apply on 8.180.6 ([0d64b89](https://github.com/hxreborn/morphe-patches/commit/0d64b8971ba4ceebe3d6329e8975fffa47499144))\n",
           "prerelease": true
         }
       ]
