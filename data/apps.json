@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T15:07:55Z",
+  "generatedAt": "2026-12-20T19:29:05Z",
   "source": {
     "owner": "Erlikx",
     "repo": "Builder-Morphe",
@@ -386,11 +386,25 @@
       "repo": "morphe-patches",
       "label": "🔥 hxreborn",
       "repoUrl": "https://github.com/hxreborn/morphe-patches",
-      "latestTag": "v1.109.0-dev.7",
-      "latestPublishedAt": "2026-12-20T13:35:28Z",
-      "latestUrl": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0-dev.7",
-      "changelog": "## [1.109.0-dev.7](https://github.com/hxreborn/morphe-patches/compare/v1.109.0-dev.6...v1.109.0-dev.7) (2026-12-20)\n\n### New Features\n\n* **Trainline - Disable tracking:** run without Branch and Crashlytics ([924f922](https://github.com/hxreborn/morphe-patches/commit/924f92249eacd4be0c82ad1e9250024a477df00c))\n",
+      "latestTag": "v1.109.0-dev.9",
+      "latestPublishedAt": "2026-12-20T17:25:01Z",
+      "latestUrl": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0-dev.9",
+      "changelog": "## [1.109.0-dev.9](https://github.com/hxreborn/morphe-patches/compare/v1.109.0-dev.8...v1.109.0-dev.9) (2026-12-20)\n\n### Bug Fixes\n\n* **MovieBox - Unlock premium:** download website files faster ([9527519](https://github.com/hxreborn/morphe-patches/commit/9527519d4df0210a28adfb562a9f3cf045f746f9))\n\n### New Features\n\n* **Citra - Remove startup prompts:** open past lockout and popups ([95056eb](https://github.com/hxreborn/morphe-patches/commit/95056ebba013e45134e1ec56e497e84a196e1693))\n* **VoCat - My Own Vocabulary - Disable tracking:** stop Firebase data ([486c190](https://github.com/hxreborn/morphe-patches/commit/486c1901b00632b94b2bc0c8e9d4d99f49384cee))\n* **X-plore File Manager - Disable tracking:** stop Firebase data ([24840b7](https://github.com/hxreborn/morphe-patches/commit/24840b7baca629d22f1b88133c10791a62e72445))\n",
       "history": [
+        {
+          "tag": "v1.109.0-dev.8",
+          "publishedAt": "2026-12-20T15:12:41Z",
+          "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0-dev.8",
+          "changelog": "## [1.109.0-dev.8](https://github.com/hxreborn/morphe-patches/compare/v1.109.0-dev.7...v1.109.0-dev.8) (2026-12-20)\n\n### Bug Fixes\n\n* **AliExpress - Fix dark mode:** brighten Profile name and back arrow ([84a6839](https://github.com/hxreborn/morphe-patches/commit/84a68398a62c9899f7dc7800d723d53f951c801f)), refs [#1520](https://github.com/hxreborn/morphe-patches/issues/1520)\n* **AliExpress - Fix dark mode:** dim Account header on Play 8.180.1 ([93039b9](https://github.com/hxreborn/morphe-patches/commit/93039b9168099dd2c447dce2f9cdea7089e75b9e)), refs [#1520](https://github.com/hxreborn/morphe-patches/issues/1520)\n",
+          "prerelease": true
+        },
+        {
+          "tag": "v1.109.0-dev.7",
+          "publishedAt": "2026-12-20T13:35:28Z",
+          "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0-dev.7",
+          "changelog": "## [1.109.0-dev.7](https://github.com/hxreborn/morphe-patches/compare/v1.109.0-dev.6...v1.109.0-dev.7) (2026-12-20)\n\n### New Features\n\n* **Trainline - Disable tracking:** run without Branch and Crashlytics ([924f922](https://github.com/hxreborn/morphe-patches/commit/924f92249eacd4be0c82ad1e9250024a477df00c))\n",
+          "prerelease": true
+        },
         {
           "tag": "v1.109.0-dev.6",
           "publishedAt": "2026-12-20T13:24:26Z",
@@ -403,20 +417,6 @@
           "publishedAt": "2026-12-20T12:42:34Z",
           "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0-dev.5",
           "changelog": "## [1.109.0-dev.5](https://github.com/hxreborn/morphe-patches/compare/v1.109.0-dev.4...v1.109.0-dev.5) (2026-12-20)\n\n### New Features\n\n* **DataLake 3.0 - Allow mock locations:** run with developer mode on ([1858c97](https://github.com/hxreborn/morphe-patches/commit/1858c974e7273b7119b119e70f3e9a1709015cad))\n* **Proton Mail - GmsCore support:** receive notifications via MicroG RE ([8c04fef](https://github.com/hxreborn/morphe-patches/commit/8c04fef6bc722a2442b92817a2bb028977acef69)), closes [#1600](https://github.com/hxreborn/morphe-patches/issues/1600)\n* **Simkl Lists - Open IMDb and TMDB links:** search titles from links ([67af0a4](https://github.com/hxreborn/morphe-patches/commit/67af0a41e7baf3380ba555b4c05daa34d3e749d0)), refs [#1610](https://github.com/hxreborn/morphe-patches/issues/1610)\n",
-          "prerelease": true
-        },
-        {
-          "tag": "v1.109.0-dev.4",
-          "publishedAt": "2026-12-20T12:16:33Z",
-          "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0-dev.4",
-          "changelog": "## [1.109.0-dev.4](https://github.com/hxreborn/morphe-patches/compare/v1.109.0-dev.3...v1.109.0-dev.4) (2026-12-20)\n\n### Bug Fixes\n\n* **Air Explorer - Remove Pro promotion:** open without Play licensing ([f48c2dc](https://github.com/hxreborn/morphe-patches/commit/f48c2dc0ce08a7cd63ae8f4070275a1819bfb11e))\n* **Athan - Remove ads:** open Home reliably at cold start ([1b0a364](https://github.com/hxreborn/morphe-patches/commit/1b0a364f43a748b3111eb29d30b5ea5cf8150ab7))\n\n### New Features\n\n* **1Weather - Hide sponsored stories and promos:** shorten Today screen ([4612cb9](https://github.com/hxreborn/morphe-patches/commit/4612cb98f815999110f975777c652252ee8c4e05))\n* **Air Explorer - Remove Pro promotion:** hide it on three more pages ([0fc17d3](https://github.com/hxreborn/morphe-patches/commit/0fc17d3ab35bd31747e9723bbcf083e8fc30b614))\n* **BetterSleep - Skip rating screens:** go back to app after sessions ([adc2e65](https://github.com/hxreborn/morphe-patches/commit/adc2e65cf7021f28333b4d5aa2a2c46dfd9521d8))\n* **Flipboard - AMOLED dark theme:** make dark mode pages pure black ([0277369](https://github.com/hxreborn/morphe-patches/commit/0277369a3bfb359883290594420a10b91cd8f4f3))\n* **Ground News - AMOLED dark theme:** make dark mode pages pure black ([d2a8d01](https://github.com/hxreborn/morphe-patches/commit/d2a8d01e19a88fc9d9811dcede811942aa60a72d))\n* **Keepa - AMOLED dark theme:** make dark mode pages pure black ([efe0758](https://github.com/hxreborn/morphe-patches/commit/efe0758d9d9fd51e3b4c1b262c5f1bb39568bed3))\n* **Medal - Remove watermark:** save clips without logo or closing card ([1f20add](https://github.com/hxreborn/morphe-patches/commit/1f20add9456ccc652bde0255e5fe7bb65ccc9d4d))\n* **Nextdoor - Remove utm tracking from shared links:** clean links ([b7c9991](https://github.com/hxreborn/morphe-patches/commit/b7c9991bbc68909f776760948bad5b632b4949bd)), closes [#1594](https://github.com/hxreborn/morphe-patches/issues/1594)\n* **Trainline - Disable ad SDKs:** start without ad networks ([22869da](https://github.com/hxreborn/morphe-patches/commit/22869dac000ac310769adf0ccb709f65f537a140))\n* **Viber - Compact ChatGPT replies:** fold replies into one line ([4553e72](https://github.com/hxreborn/morphe-patches/commit/4553e72ec802f27cb4f7acf64e6e7a3030d8776d)), closes [#1574](https://github.com/hxreborn/morphe-patches/issues/1574)\n* **Wattpad - AMOLED dark theme:** make dark mode pages pure black ([aac063e](https://github.com/hxreborn/morphe-patches/commit/aac063ee2f9873f2fc43daea78225106a8b689a8))\n",
-          "prerelease": true
-        },
-        {
-          "tag": "v1.109.0-dev.3",
-          "publishedAt": "2026-12-20T10:18:42Z",
-          "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0-dev.3",
-          "changelog": "## [1.109.0-dev.3](https://github.com/hxreborn/morphe-patches/compare/v1.109.0-dev.2...v1.109.0-dev.3) (2026-12-20)\n\n### Bug Fixes\n\n* **Audiomack - Disable tracking:** open Home when signed in ([dfb97c7](https://github.com/hxreborn/morphe-patches/commit/dfb97c7a18ce9ff05fc4c37a79f26515a9fa1c8c))\n",
           "prerelease": true
         }
       ]
