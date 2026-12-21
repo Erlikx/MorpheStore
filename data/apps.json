@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T01:55:03Z",
+  "generatedAt": "2026-12-21T08:35:54Z",
   "source": {
     "owner": "Erlikx",
     "repo": "Builder-Morphe",
@@ -346,11 +346,18 @@
       "repo": "Gboard-patches",
       "label": "⌨️ JasonWu Gboard",
       "repoUrl": "https://github.com/jasonwu1994/Gboard-patches",
-      "latestTag": "v5.1.0",
-      "latestPublishedAt": "2026-12-13T23:07:22Z",
-      "latestUrl": "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.0",
-      "changelog": "### ✨ New Features\n\n* **Gboard:** **Second Toolbar Row**: add **Auto-close after tap**. When it is on, tapping a button on the second toolbar row hides the row.\n  * Add **Pin second toolbar** in **Edit toolbar buttons** to switch this right from the keyboard: a filled pin keeps the row open, an outlined pin hides it after a tap.\n* **Gboard:** **Frosted Glass**: the emoji, GIF and sticker pages now get the Frosted Glass effect too.\n  * The bottom toolbar follows **Background transparency**, like the keyboard background.\n  * The tabs on the bottom toolbar and the search box and back button in the top-left corner follow **Key transparency**, like the keys. The selected tab keeps the theme's accent color.\n\n### 🐛 Bug Fixes\n\n* **Gboard:** **Clipboard**: fix a just-copied clip staying in \"Recent\" after you pin it, while the \"Pinned\" section stays empty.\n\n### ✨ 新功能\n\n* **Gboard:** **第二排工具列**：新增**點擊後自動收起**。開啟後，點擊第二排的按鈕會自動收起第二排。\n  * 在**編輯第二排按鈕**加入**釘選第二排工具列**，即可直接在鍵盤上切換：實心圖釘表示保持開啟，空心圖釘表示點擊後收起。\n* **Gboard:** **磨砂玻璃**：表情符號、GIF 和貼圖頁面也套用磨砂玻璃效果。\n  * 底部工具列會跟鍵盤背景一樣，套用**背景透明度**。\n  * 底部的分頁按鈕、左上角的搜尋框和返回按鈕，會跟按鍵一樣套用**按鍵透明度**；選中的分頁維持主題的強調色。\n\n### 🐛 修復\n\n* **Gboard:** **剪貼簿**：修復釘選剛複製的剪貼簿項目後，項目仍留在「最近」、「已固定」區卻是空的問題。\n",
+      "latestTag": "v5.1.1-dev.1",
+      "latestPublishedAt": "2026-12-21T03:03:42Z",
+      "latestUrl": "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.1-dev.1",
+      "changelog": "### 🐛 Bug Fixes\n\n* **Gboard:** **Backup & Restore**: fix the clipboard suggestion no longer appearing above the keyboard after importing **Gboard settings** from a Gboard personal data backup.\n  * Exported Gboard settings no longer include the time of the last clipboard suggestion you tapped, so a backup can't hide clips you copy later.\n  * If clipboard suggestions are already missing, import a backup again with **Gboard settings** selected, then tap **Restart Gboard** on the result page. Older backups that still contain this time work too.\n\n### 🐛 修復\n\n* **Gboard:** **備份與還原**：修復從 Gboard 個人化資料備份匯入 **Gboard 設定**後，鍵盤上方不再出現剪貼簿建議的問題。\n  * 匯出的 Gboard 設定不再包含上次點選剪貼簿建議的時間，備份不會再擋住之後複製的內容。\n  * 如果剪貼簿建議已經不見，重新匯入一次備份並勾選 **Gboard 設定**，再按結果頁的**重新啟動 Gboard** 即可恢復；仍含這個時間的舊備份也可以使用。\n",
       "history": [
+        {
+          "tag": "v5.1.0",
+          "publishedAt": "2026-12-13T23:07:22Z",
+          "url": "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.0",
+          "changelog": "### ✨ New Features\n\n* **Gboard:** **Second Toolbar Row**: add **Auto-close after tap**. When it is on, tapping a button on the second toolbar row hides the row.\n  * Add **Pin second toolbar** in **Edit toolbar buttons** to switch this right from the keyboard: a filled pin keeps the row open, an outlined pin hides it after a tap.\n* **Gboard:** **Frosted Glass**: the emoji, GIF and sticker pages now get the Frosted Glass effect too.\n  * The bottom toolbar follows **Background transparency**, like the keyboard background.\n  * The tabs on the bottom toolbar and the search box and back button in the top-left corner follow **Key transparency**, like the keys. The selected tab keeps the theme's accent color.\n\n### 🐛 Bug Fixes\n\n* **Gboard:** **Clipboard**: fix a just-copied clip staying in \"Recent\" after you pin it, while the \"Pinned\" section stays empty.\n\n### ✨ 新功能\n\n* **Gboard:** **第二排工具列**：新增**點擊後自動收起**。開啟後，點擊第二排的按鈕會自動收起第二排。\n  * 在**編輯第二排按鈕**加入**釘選第二排工具列**，即可直接在鍵盤上切換：實心圖釘表示保持開啟，空心圖釘表示點擊後收起。\n* **Gboard:** **磨砂玻璃**：表情符號、GIF 和貼圖頁面也套用磨砂玻璃效果。\n  * 底部工具列會跟鍵盤背景一樣，套用**背景透明度**。\n  * 底部的分頁按鈕、左上角的搜尋框和返回按鈕，會跟按鍵一樣套用**按鍵透明度**；選中的分頁維持主題的強調色。\n\n### 🐛 修復\n\n* **Gboard:** **剪貼簿**：修復釘選剛複製的剪貼簿項目後，項目仍留在「最近」、「已固定」區卻是空的問題。\n",
+          "prerelease": false
+        },
         {
           "tag": "v5.1.0-dev.3",
           "publishedAt": "2026-12-12T23:43:33Z",
@@ -371,13 +378,6 @@
           "url": "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.0.1",
           "changelog": "### 🐛 Bug Fixes\n\n* **Gboard:** `AI Writing Tools`: fix every writing tool showing \"Can't use this tool right now\" when the Gboard server backend is selected.\n* **Gboard:** `Inline Suggestions`: fix the gray inline completion still not appearing after **Text correction > Smart Compose** is turned on.\n* **Gboard:** `Signature Bypass`: fix the landscape keyboard on Android 15 and later leaving an empty strip beside the camera cutout.\n* **Gboard:** **Frosted Glass**: fix the keyboard losing the Frosted Glass effect after switching to one-handed mode.\n  * The empty area beside the keyboard is now tinted too, without drawing the keyboard body's border.\n  * The side buttons now follow **Key transparency** like the keys.\n  * Full-width keyboards keep the theme's rounded corners.\n\n### 🐛 修復\n\n* **Gboard:** `AI Writing Tools`：修復選擇 Gboard 伺服器後端時，所有寫作工具都顯示「目前無法使用這個工具」的問題。\n* **Gboard:** `Inline Suggestions`：修復開啟**修正和建議 > 智慧撰寫**後，仍不會出現灰色自動完成文字的問題。\n* **Gboard:** `Signature Bypass`：修復 Android 15 以上的橫向鍵盤，在相機挖孔旁留下一條空白的問題。\n* **Gboard:** **磨砂玻璃**：修復切換到單手模式後，鍵盤失去磨砂玻璃效果的問題。\n  * 鍵盤旁的空白區域會一起著色，但不會畫出鍵盤本體的邊框。\n  * 側邊按鈕會跟按鍵一樣，套用**按鍵透明度**。\n  * 一般寬度的鍵盤會保留主題的圓角。\n",
           "prerelease": false
-        },
-        {
-          "tag": "v5.0.1-dev.1",
-          "publishedAt": "2026-12-10T09:08:44Z",
-          "url": "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.0.1-dev.1",
-          "changelog": "### 🐛 Bug Fixes\n\n* **Gboard:** `AI Writing Tools`: fix every writing tool showing \"Can't use this tool right now\" when the Gboard server backend is selected.\n* **Gboard:** `Inline Suggestions`: fix the gray inline completion still not appearing after **Text correction > Smart Compose** is turned on.\n* **Gboard:** `Signature Bypass`: fix the landscape keyboard on Android 15 and later leaving an empty strip beside the camera cutout.\n* **Gboard:** **Frosted Glass**: fix the keyboard losing the Frosted Glass effect after switching to one-handed mode.\n  * The empty area beside the keyboard is now tinted too, without drawing the keyboard body's border.\n  * The side buttons now follow **Key transparency** like the keys.\n  * Full-width keyboards keep the theme's rounded corners.\n\n### 🐛 修復\n\n* **Gboard:** `AI Writing Tools`：修復選擇 Gboard 伺服器後端時，所有寫作工具都顯示「目前無法使用這個工具」的問題。\n* **Gboard:** `Inline Suggestions`：修復開啟**修正和建議 > 智慧撰寫**後，仍不會出現灰色自動完成文字的問題。\n* **Gboard:** `Signature Bypass`：修復 Android 15 以上的橫向鍵盤，在相機挖孔旁留下一條空白的問題。\n* **Gboard:** **磨砂玻璃**：修復切換到單手模式後，鍵盤失去磨砂玻璃效果的問題。\n  * 鍵盤旁的空白區域會一起著色，但不會畫出鍵盤本體的邊框。\n  * 側邊按鈕會跟按鍵一樣，套用**按鍵透明度**。\n  * 一般寬度的鍵盤會保留主題的圓角。\n",
-          "prerelease": true
         }
       ]
     },
@@ -386,11 +386,18 @@
       "repo": "morphe-patches",
       "label": "🔥 hxreborn",
       "repoUrl": "https://github.com/hxreborn/morphe-patches",
-      "latestTag": "v1.110.0-dev.1",
-      "latestPublishedAt": "2026-12-21T00:43:12Z",
-      "latestUrl": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.110.0-dev.1",
-      "changelog": "## [1.110.0-dev.1](https://github.com/hxreborn/morphe-patches/compare/v1.109.0...v1.110.0-dev.1) (2026-12-21)\n\n### Bug Fixes\n\n* **Pepper:** receive push notifications ([c4a30e8](https://github.com/hxreborn/morphe-patches/commit/c4a30e8dbf6a021825d1c2f6aa9aeda1ded9b116))\n* receive push notifications in apps with Firebase ([975cac0](https://github.com/hxreborn/morphe-patches/commit/975cac05c3a7fe7037542210eb6c2c1e5daa7537))\n\n### New Features\n\n* **Duolingo - Disable tracking:** stop Adjust and Sentry reports ([93a7731](https://github.com/hxreborn/morphe-patches/commit/93a7731adb1820b1990f0e275871df5e5de55e34)), closes [#1616](https://github.com/hxreborn/morphe-patches/issues/1616)\n* update to Patcher 2.9.1 ([15d4e39](https://github.com/hxreborn/morphe-patches/commit/15d4e395499b4d1d298204ea69be6cbe4fb75e23))\n",
+      "latestTag": "v1.110.0-dev.2",
+      "latestPublishedAt": "2026-12-21T08:31:07Z",
+      "latestUrl": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.110.0-dev.2",
+      "changelog": "## [1.110.0-dev.2](https://github.com/hxreborn/morphe-patches/compare/v1.110.0-dev.1...v1.110.0-dev.2) (2026-12-21)\n\n### Bug Fixes\n\n* **MovieBox - Unlock premium:** adapt to 21/12/2026 changes for 1080p ([f62c8bb](https://github.com/hxreborn/morphe-patches/commit/f62c8bbf5b0d22e42f0365388176cc68882eb9f8))\n\n### New Features\n\n* **MovieBox - Copy debug info:** explain missing download qualities ([7eaca5e](https://github.com/hxreborn/morphe-patches/commit/7eaca5e55950a99dccf5a79d92866a58d0ea2231))\n",
       "history": [
+        {
+          "tag": "v1.110.0-dev.1",
+          "publishedAt": "2026-12-21T00:43:12Z",
+          "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.110.0-dev.1",
+          "changelog": "## [1.110.0-dev.1](https://github.com/hxreborn/morphe-patches/compare/v1.109.0...v1.110.0-dev.1) (2026-12-21)\n\n### Bug Fixes\n\n* **Pepper:** receive push notifications ([c4a30e8](https://github.com/hxreborn/morphe-patches/commit/c4a30e8dbf6a021825d1c2f6aa9aeda1ded9b116))\n* receive push notifications in apps with Firebase ([975cac0](https://github.com/hxreborn/morphe-patches/commit/975cac05c3a7fe7037542210eb6c2c1e5daa7537))\n\n### New Features\n\n* **Duolingo - Disable tracking:** stop Adjust and Sentry reports ([93a7731](https://github.com/hxreborn/morphe-patches/commit/93a7731adb1820b1990f0e275871df5e5de55e34)), closes [#1616](https://github.com/hxreborn/morphe-patches/issues/1616)\n* update to Patcher 2.9.1 ([15d4e39](https://github.com/hxreborn/morphe-patches/commit/15d4e395499b4d1d298204ea69be6cbe4fb75e23))\n",
+          "prerelease": true
+        },
         {
           "tag": "v1.109.0",
           "publishedAt": "2026-12-21T00:11:55Z",
@@ -410,13 +417,6 @@
           "publishedAt": "2026-12-20T15:12:41Z",
           "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0-dev.8",
           "changelog": "## [1.109.0-dev.8](https://github.com/hxreborn/morphe-patches/compare/v1.109.0-dev.7...v1.109.0-dev.8) (2026-12-20)\n\n### Bug Fixes\n\n* **AliExpress - Fix dark mode:** brighten Profile name and back arrow ([84a6839](https://github.com/hxreborn/morphe-patches/commit/84a68398a62c9899f7dc7800d723d53f951c801f)), refs [#1520](https://github.com/hxreborn/morphe-patches/issues/1520)\n* **AliExpress - Fix dark mode:** dim Account header on Play 8.180.1 ([93039b9](https://github.com/hxreborn/morphe-patches/commit/93039b9168099dd2c447dce2f9cdea7089e75b9e)), refs [#1520](https://github.com/hxreborn/morphe-patches/issues/1520)\n",
-          "prerelease": true
-        },
-        {
-          "tag": "v1.109.0-dev.7",
-          "publishedAt": "2026-12-20T13:35:28Z",
-          "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0-dev.7",
-          "changelog": "## [1.109.0-dev.7](https://github.com/hxreborn/morphe-patches/compare/v1.109.0-dev.6...v1.109.0-dev.7) (2026-12-20)\n\n### New Features\n\n* **Trainline - Disable tracking:** run without Branch and Crashlytics ([924f922](https://github.com/hxreborn/morphe-patches/commit/924f92249eacd4be0c82ad1e9250024a477df00c))\n",
           "prerelease": true
         }
       ]
