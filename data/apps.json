@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T21:09:59Z",
+  "generatedAt": "2026-12-25T01:36:56Z",
   "source": {
     "owner": "Erlikx",
     "repo": "Builder-Morphe",
@@ -306,37 +306,37 @@
       "repo": "hoomans-morphe-patches",
       "label": "🎬 Hooman's Patches",
       "repoUrl": "https://github.com/arandomhooman/hoomans-morphe-patches",
-      "latestTag": "v1.54.0",
-      "latestPublishedAt": "2026-12-17T05:30:11Z",
-      "latestUrl": "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.54.0",
-      "changelog": "## [1.54.0](https://github.com/arandomhooman/hoomans-morphe-patches/compare/v1.53.0...v1.54.0) (2026-12-17)\n\n### 🐛 Bug Fixes\n\n* **tumblr:** stop blog search crash from filtered ads ([4007c1c](https://github.com/arandomhooman/hoomans-morphe-patches/commit/4007c1c3f60bc60fdd15d5801eb0dc2a2fe4ebfc))\n* **twitch:** default to as.luminous.dev proxy ([c907cbd](https://github.com/arandomhooman/hoomans-morphe-patches/commit/c907cbd4cd4862b026f1724e1bae56318d20199d))\n\n### ✨ New Features\n\n* **webtoon:** support 26.102.1 and 26.121.2 ([12a72fe](https://github.com/arandomhooman/hoomans-morphe-patches/commit/12a72fe9a575fb40fe832ff51ca516f9878e3294))\n",
+      "latestTag": "v1.56.1",
+      "latestPublishedAt": "2026-12-25T00:31:51Z",
+      "latestUrl": "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.56.1",
+      "changelog": "## [1.56.1](https://github.com/arandomhooman/hoomans-morphe-patches/compare/v1.56.0...v1.56.1) (2026-12-25)\n\n### 🐛 Bug Fixes\n\n* **bandlab:** keep the Retune button available ([30b0411](https://github.com/arandomhooman/hoomans-morphe-patches/commit/30b041152edf610ebfd314c5fb378d4099f91efb))\n* **poweramp:** import settings exported by the patched app ([3355551](https://github.com/arandomhooman/hoomans-morphe-patches/commit/335555166d3e6fe285b45813dc7c0a21bfccb823))\n",
       "history": [
+        {
+          "tag": "v1.56.0",
+          "publishedAt": "2026-12-24T23:37:15Z",
+          "url": "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.56.0",
+          "changelog": "## [1.56.0](https://github.com/arandomhooman/hoomans-morphe-patches/compare/v1.55.0...v1.56.0) (2026-12-24)\n\n### 🐛 Bug Fixes\n\n* **blockerhero:** make Time Delay and Myself partners work without an account ([905c143](https://github.com/arandomhooman/hoomans-morphe-patches/commit/905c1433e48d6429623c3f0d9ae7296e5cddf426))\n* **hevy:** correct the Unlock Pro description ([f34d3c2](https://github.com/arandomhooman/hoomans-morphe-patches/commit/f34d3c208bc9253f3d0af4c86884ea65fa4bf6b1))\n* **mixel:** unlock the remaining pro features ([6a17a32](https://github.com/arandomhooman/hoomans-morphe-patches/commit/6a17a320b2e920317536192370bcdcf8a1bf2736))\n\n### ✨ New Features\n\n* **finch:** support 3.73.203 ([6510387](https://github.com/arandomhooman/hoomans-morphe-patches/commit/65103878904bf86c4c87e0f4790f21bf1fbf5b0d))\n",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.55.0",
+          "publishedAt": "2026-12-24T22:49:02Z",
+          "url": "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.55.0",
+          "changelog": "## [1.55.0](https://github.com/arandomhooman/hoomans-morphe-patches/compare/v1.54.0...v1.55.0) (2026-12-24)\n\n### ✨ New Features\n\n* **webtoon:** add Disable promo popups patch ([c2dc3fa](https://github.com/arandomhooman/hoomans-morphe-patches/commit/c2dc3fa1ea6abc41069531187502781b220e3ab6))\n",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.54.0",
+          "publishedAt": "2026-12-17T05:30:11Z",
+          "url": "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.54.0",
+          "changelog": "## [1.54.0](https://github.com/arandomhooman/hoomans-morphe-patches/compare/v1.53.0...v1.54.0) (2026-12-17)\n\n### 🐛 Bug Fixes\n\n* **tumblr:** stop blog search crash from filtered ads ([4007c1c](https://github.com/arandomhooman/hoomans-morphe-patches/commit/4007c1c3f60bc60fdd15d5801eb0dc2a2fe4ebfc))\n* **twitch:** default to as.luminous.dev proxy ([c907cbd](https://github.com/arandomhooman/hoomans-morphe-patches/commit/c907cbd4cd4862b026f1724e1bae56318d20199d))\n\n### ✨ New Features\n\n* **webtoon:** support 26.102.1 and 26.121.2 ([12a72fe](https://github.com/arandomhooman/hoomans-morphe-patches/commit/12a72fe9a575fb40fe832ff51ca516f9878e3294))\n",
+          "prerelease": false
+        },
         {
           "tag": "v1.53.0",
           "publishedAt": "2026-09-21T00:23:19Z",
           "url": "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.53.0",
           "changelog": "## [1.53.0](https://github.com/arandomhooman/hoomans-morphe-patches/compare/v1.52.1...v1.53.0) (2026-09-21)\n\n### ✨ New Features\n\n* **twitch:** add custom proxy URL option ([1b6c1c1](https://github.com/arandomhooman/hoomans-morphe-patches/commit/1b6c1c12aa748bdcb53afa8a3f61ec549a1ad0e3))\n",
-          "prerelease": false
-        },
-        {
-          "tag": "v1.52.1",
-          "publishedAt": "2026-09-21T00:09:07Z",
-          "url": "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.52.1",
-          "changelog": "## [1.52.1](https://github.com/arandomhooman/hoomans-morphe-patches/compare/v1.52.0...v1.52.1) (2026-09-21)\n\n### 🐛 Bug Fixes\n\n* **quizlet:** respect textbook answer limits ([c34bf64](https://github.com/arandomhooman/hoomans-morphe-patches/commit/c34bf641031c74b23ccb8d104e942b43705bbb0a))\n",
-          "prerelease": false
-        },
-        {
-          "tag": "v1.52.0",
-          "publishedAt": "2026-09-20T00:18:01Z",
-          "url": "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.52.0",
-          "changelog": "## [1.52.0](https://github.com/arandomhooman/hoomans-morphe-patches/compare/v1.51.1...v1.52.0) (2026-09-20)\n\n### 🐛 Bug Fixes\n\n* **tumblr:** guard ad filtering against null items ([41abcaf](https://github.com/arandomhooman/hoomans-morphe-patches/commit/41abcafa6f86e03547817f6479e089e6dd8ad6b1))\n* **twitch:** repair ads and deleted messages ([7db6045](https://github.com/arandomhooman/hoomans-morphe-patches/commit/7db604596da5f1d47123b1e60705b95b492ffda0))\n\n### ✨ New Features\n\n* **twitch:** restore push notifications ([0c11967](https://github.com/arandomhooman/hoomans-morphe-patches/commit/0c11967f4b1a92a3a655d2f0a687193607b383f7))\n",
-          "prerelease": false
-        },
-        {
-          "tag": "v1.51.1",
-          "publishedAt": "2026-08-25T18:01:14Z",
-          "url": "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.51.1",
-          "changelog": "## [1.51.1](https://github.com/arandomhooman/hoomans-morphe-patches/compare/v1.51.0...v1.51.1) (2026-08-25)\n\n### 🐛 Bug Fixes\n\n* remove Projectivy Launcher Unlock Premium patch (DMCA takedown request) ([e151176](https://github.com/arandomhooman/hoomans-morphe-patches/commit/e151176b337568dcbb30919b68331f01d9d11f80))\n",
           "prerelease": false
         }
       ]
@@ -386,11 +386,25 @@
       "repo": "morphe-patches",
       "label": "🔥 hxreborn",
       "repoUrl": "https://github.com/hxreborn/morphe-patches",
-      "latestTag": "v1.111.0-dev.5",
-      "latestPublishedAt": "2026-12-24T19:23:33Z",
-      "latestUrl": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.111.0-dev.5",
-      "changelog": "## [1.111.0-dev.5](https://github.com/hxreborn/morphe-patches/compare/v1.111.0-dev.4...v1.111.0-dev.5) (2026-12-24)\n\n### Bug Fixes\n\n* **ForusApp - Unlock premium:** patch full app bundle ([cc2f7d9](https://github.com/hxreborn/morphe-patches/commit/cc2f7d9ffe02c5d786c4cb89b15fa99b394fab99))\n* **MovieBox - Unlock premium:** adapt to 24/12/2026 changes for 4K ([27f9b68](https://github.com/hxreborn/morphe-patches/commit/27f9b68a2214a69dfd48c4a222ea032d9ea68761))\n* **MovieBox - Unlock premium:** adapt to 24/12/2026 changes for accounts ([f9012ba](https://github.com/hxreborn/morphe-patches/commit/f9012ba2031b7112af06ae5cb72f06ee65ed78f7))\n* **MovieBox - Unlock premium:** adapt to 24/12/2026 film limit ([d45d329](https://github.com/hxreborn/morphe-patches/commit/d45d3290a2d6583d461337fd422fc704c987a35e))\n* **MovieBox TV - Fix quality selection:** adapt to 24/12/2026 film limit ([58b010b](https://github.com/hxreborn/morphe-patches/commit/58b010b88990d4e9a5cab29c70d45bbc5aa6cab6))\n* **MovieBox TV - Fix quality selection:** adapt to 24/12/2026 refusals ([f2c285b](https://github.com/hxreborn/morphe-patches/commit/f2c285bfda98d50708bbb3091cceac10610e6c66))\n* **Xtream Player - Full Android Auto screen:** support Video in motion ([eb28d51](https://github.com/hxreborn/morphe-patches/commit/eb28d51c7ab6f8d976049fdbc1172a5b3012375d))\n\n### New Features\n\n* **Nextdoor - Remove sponsored posts:** remove ads above comments ([59744dc](https://github.com/hxreborn/morphe-patches/commit/59744dcbd8b4786dfcf7d33c2381e2918b82166e))\n",
+      "latestTag": "v1.111.0",
+      "latestPublishedAt": "2026-12-25T00:07:54Z",
+      "latestUrl": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.111.0",
+      "changelog": "## [1.111.0](https://github.com/hxreborn/morphe-patches/compare/v1.110.0...v1.111.0) (2026-12-25)\n\n### Bug Fixes\n\n* **clever-tanken - GmsCore support:** keep app open on map tab ([26246ae](https://github.com/hxreborn/morphe-patches/commit/26246ae1af704612800fad1cbdad2079d8df998d))\n* **clever-tanken - GmsCore support:** open map without GmsCore location ([e9385bc](https://github.com/hxreborn/morphe-patches/commit/e9385bc21419d5a0839121b47633a71bd215d96f))\n* **DeepSeek - Patches menu:** improve Simplified Chinese wording ([f5abf26](https://github.com/hxreborn/morphe-patches/commit/f5abf26340a1cc915fc62c49c54b226f7f20ca38))\n* **DeepSeek:** swipe up for new chat in short and streaming chats ([5748cb9](https://github.com/hxreborn/morphe-patches/commit/5748cb93564d1ae60afd2adac4a81566988afac1))\n* **ForusApp - Unlock premium:** patch full app bundle ([cc2f7d9](https://github.com/hxreborn/morphe-patches/commit/cc2f7d9ffe02c5d786c4cb89b15fa99b394fab99))\n* **GmsCore support:** open map screens on phones without GmsCore ([21db797](https://github.com/hxreborn/morphe-patches/commit/21db797e930be8a1294bce40c11e420c8b41a334))\n* **MovieBox - Unlock premium:** adapt to 24/12/2026 changes for 4K ([27f9b68](https://github.com/hxreborn/morphe-patches/commit/27f9b68a2214a69dfd48c4a222ea032d9ea68761))\n* **MovieBox - Unlock premium:** adapt to 24/12/2026 changes for accounts ([f9012ba](https://github.com/hxreborn/morphe-patches/commit/f9012ba2031b7112af06ae5cb72f06ee65ed78f7))\n* **MovieBox - Unlock premium:** adapt to 24/12/2026 film limit ([d45d329](https://github.com/hxreborn/morphe-patches/commit/d45d3290a2d6583d461337fd422fc704c987a35e))\n* **MovieBox TV - Fix quality selection:** adapt to 24/12/2026 film limit ([58b010b](https://github.com/hxreborn/morphe-patches/commit/58b010b88990d4e9a5cab29c70d45bbc5aa6cab6))\n* **MovieBox TV - Fix quality selection:** adapt to 24/12/2026 refusals ([f2c285b](https://github.com/hxreborn/morphe-patches/commit/f2c285bfda98d50708bbb3091cceac10610e6c66))\n* **MovieBox TV - Fix quality selection:** play full episodes and films ([197987a](https://github.com/hxreborn/morphe-patches/commit/197987a082e87bf4e16d331da493ecff08c778bb))\n* **Nextdoor - Sanitize sharing links:** remove account and share IDs ([3dee608](https://github.com/hxreborn/morphe-patches/commit/3dee6087182dad11e917c5462b88e7df3fc2fbaa))\n* **Proton VPN - Split tunneling rules:** detect banks and NFC wallets ([b4dccf3](https://github.com/hxreborn/morphe-patches/commit/b4dccf3d10dc55db9b485d1bda55ec01f1706ce7))\n* **Proton VPN - Split tunneling rules:** detect US banks and brokerages ([d35f5eb](https://github.com/hxreborn/morphe-patches/commit/d35f5eb443433369a5abebe9b08ae9e4ff9a28f3))\n* **Proton VPN - Split tunneling rules:** keep matches on partial scans ([9ea283a](https://github.com/hxreborn/morphe-patches/commit/9ea283aa0d09ef174caf917e64597f0e655af9ef))\n* **Proton VPN - Split tunneling rules:** retry failed app scans ([c60590e](https://github.com/hxreborn/morphe-patches/commit/c60590ec391389694f69a5e5e2f4fb9c93943671))\n* **Proton VPN - Split tunneling rules:** skip system apps in No category ([98161bb](https://github.com/hxreborn/morphe-patches/commit/98161bb08767c8ae9fd20f4d093138cd76d7a0ca))\n* **Proton VPN - Split tunneling rules:** skip unread uncategorized apps ([46fef3c](https://github.com/hxreborn/morphe-patches/commit/46fef3c2deaa6e6089706fdb9cd480b98f11bf76))\n* **TradingView - Unlock chart features:** show drawings in replay ([704f984](https://github.com/hxreborn/morphe-patches/commit/704f98433eb120383353e8987cbe0e6621714f5a))\n* **TradingView - Unlock chart features:** start replay at any chosen bar ([91a18e6](https://github.com/hxreborn/morphe-patches/commit/91a18e6f05fa6d698029d4301c8ffe9b82c24123))\n* **TradingView - Unlock chart features:** start replay at chosen date ([5c091cf](https://github.com/hxreborn/morphe-patches/commit/5c091cfe65b13cb0cfd6baa5135145fddbb2bc34)), closes [#1656](https://github.com/hxreborn/morphe-patches/issues/1656)\n*\n\n…",
       "history": [
+        {
+          "tag": "v1.111.0-dev.6",
+          "publishedAt": "2026-12-24T21:32:07Z",
+          "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.111.0-dev.6",
+          "changelog": "## [1.111.0-dev.6](https://github.com/hxreborn/morphe-patches/compare/v1.111.0-dev.5...v1.111.0-dev.6) (2026-12-24)\n\n### Bug Fixes\n\n* **clever-tanken - GmsCore support:** open map without GmsCore location ([e9385bc](https://github.com/hxreborn/morphe-patches/commit/e9385bc21419d5a0839121b47633a71bd215d96f))\n\n### New Features\n\n* **Margins - Hide home cards:** remove book suggestions and club prompt ([f787fbc](https://github.com/hxreborn/morphe-patches/commit/f787fbc807ccf4364d781f18ef31f15397a5aafb))\n* **Proton Mail - M3E loading indicator:** replace loading spinners ([c669e5b](https://github.com/hxreborn/morphe-patches/commit/c669e5b23208d17e0f80e337c1c49cdd7b7ec6fb))\n",
+          "prerelease": true
+        },
+        {
+          "tag": "v1.111.0-dev.5",
+          "publishedAt": "2026-12-24T19:23:33Z",
+          "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.111.0-dev.5",
+          "changelog": "## [1.111.0-dev.5](https://github.com/hxreborn/morphe-patches/compare/v1.111.0-dev.4...v1.111.0-dev.5) (2026-12-24)\n\n### Bug Fixes\n\n* **ForusApp - Unlock premium:** patch full app bundle ([cc2f7d9](https://github.com/hxreborn/morphe-patches/commit/cc2f7d9ffe02c5d786c4cb89b15fa99b394fab99))\n* **MovieBox - Unlock premium:** adapt to 24/12/2026 changes for 4K ([27f9b68](https://github.com/hxreborn/morphe-patches/commit/27f9b68a2214a69dfd48c4a222ea032d9ea68761))\n* **MovieBox - Unlock premium:** adapt to 24/12/2026 changes for accounts ([f9012ba](https://github.com/hxreborn/morphe-patches/commit/f9012ba2031b7112af06ae5cb72f06ee65ed78f7))\n* **MovieBox - Unlock premium:** adapt to 24/12/2026 film limit ([d45d329](https://github.com/hxreborn/morphe-patches/commit/d45d3290a2d6583d461337fd422fc704c987a35e))\n* **MovieBox TV - Fix quality selection:** adapt to 24/12/2026 film limit ([58b010b](https://github.com/hxreborn/morphe-patches/commit/58b010b88990d4e9a5cab29c70d45bbc5aa6cab6))\n* **MovieBox TV - Fix quality selection:** adapt to 24/12/2026 refusals ([f2c285b](https://github.com/hxreborn/morphe-patches/commit/f2c285bfda98d50708bbb3091cceac10610e6c66))\n* **Xtream Player - Full Android Auto screen:** support Video in motion ([eb28d51](https://github.com/hxreborn/morphe-patches/commit/eb28d51c7ab6f8d976049fdbc1172a5b3012375d))\n\n### New Features\n\n* **Nextdoor - Remove sponsored posts:** remove ads above comments ([59744dc](https://github.com/hxreborn/morphe-patches/commit/59744dcbd8b4786dfcf7d33c2381e2918b82166e))\n",
+          "prerelease": true
+        },
         {
           "tag": "v1.111.0-dev.4",
           "publishedAt": "2026-12-24T11:53:09Z",
@@ -403,20 +417,6 @@
           "publishedAt": "2026-12-24T06:13:02Z",
           "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.111.0-dev.3",
           "changelog": "## [1.111.0-dev.3](https://github.com/hxreborn/morphe-patches/compare/v1.111.0-dev.2...v1.111.0-dev.3) (2026-12-24)\n\n### Bug Fixes\n\n* **GmsCore support:** open map screens on phones without GmsCore ([21db797](https://github.com/hxreborn/morphe-patches/commit/21db797e930be8a1294bce40c11e420c8b41a334))\n* **Nextdoor - Sanitize sharing links:** remove account and share IDs ([3dee608](https://github.com/hxreborn/morphe-patches/commit/3dee6087182dad11e917c5462b88e7df3fc2fbaa))\n* **TradingView - Unlock chart features:** start replay at any chosen bar ([91a18e6](https://github.com/hxreborn/morphe-patches/commit/91a18e6f05fa6d698029d4301c8ffe9b82c24123))\n\n### New Features\n\n* **clever-tanken - Disable tracking:** block usage and network reports ([9988587](https://github.com/hxreborn/morphe-patches/commit/9988587e335732bf0331a1ccd62c8ac3152d32d0))\n* **clever-tanken - GmsCore support:** show map with price markers ([f6030a6](https://github.com/hxreborn/morphe-patches/commit/f6030a6e59c87d2763bc7a458cb74bcfa5fd02df))\n* **clever-tanken - Remove ads:** clear station lists and menu ([43ee19a](https://github.com/hxreborn/morphe-patches/commit/43ee19a06e636ac6ebca7bf07729706bafcbbd8a))\n* **DeepSeek:** switch between saved accounts ([4469806](https://github.com/hxreborn/morphe-patches/commit/44698062a472dada01954b65cf0c0ee4b6ba3d0c))\n* **Punto - Unlock premium:** remove ads and upgrade prompts ([6950d9f](https://github.com/hxreborn/morphe-patches/commit/6950d9f19891e1d827f2dfd7b191829f02516adb))\n* **Weekly Calendar - Disable tracking:** stop Firebase and billing logs ([8cfc973](https://github.com/hxreborn/morphe-patches/commit/8cfc97302691b501501594b36d092fe2d35f6709))\n* **Weekly Calendar - Unlock premium:** use search and note export ([2f57e08](https://github.com/hxreborn/morphe-patches/commit/2f57e08f7eb65ccf0b37598471bfea49ed748cba))\n* **Word Finder - Disable tracking:** stop Firebase data ([03eed63](https://github.com/hxreborn/morphe-patches/commit/03eed63149ed9a338591ffdc3703b735358a4c1c))\n* **Word Finder - Remove ads:** open Ghost Mode without video or offers ([54caddd](https://github.com/hxreborn/morphe-patches/commit/54caddd1cc5442f85f6cf66c80344cb08415384a))\n",
-          "prerelease": true
-        },
-        {
-          "tag": "v1.111.0-dev.2",
-          "publishedAt": "2026-12-23T20:43:27Z",
-          "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.111.0-dev.2",
-          "changelog": "## [1.111.0-dev.2](https://github.com/hxreborn/morphe-patches/compare/v1.111.0-dev.1...v1.111.0-dev.2) (2026-12-23)\n\n### Bug Fixes\n\n* **DeepSeek:** swipe up for new chat in short and streaming chats ([5748cb9](https://github.com/hxreborn/morphe-patches/commit/5748cb93564d1ae60afd2adac4a81566988afac1))\n* **Proton VPN - Split tunneling rules:** detect banks and NFC wallets ([b4dccf3](https://github.com/hxreborn/morphe-patches/commit/b4dccf3d10dc55db9b485d1bda55ec01f1706ce7))\n* **Proton VPN - Split tunneling rules:** detect US banks and brokerages ([d35f5eb](https://github.com/hxreborn/morphe-patches/commit/d35f5eb443433369a5abebe9b08ae9e4ff9a28f3))\n* **Proton VPN - Split tunneling rules:** keep matches on partial scans ([9ea283a](https://github.com/hxreborn/morphe-patches/commit/9ea283aa0d09ef174caf917e64597f0e655af9ef))\n* **Proton VPN - Split tunneling rules:** retry failed app scans ([c60590e](https://github.com/hxreborn/morphe-patches/commit/c60590ec391389694f69a5e5e2f4fb9c93943671))\n* **Proton VPN - Split tunneling rules:** skip system apps in No category ([98161bb](https://github.com/hxreborn/morphe-patches/commit/98161bb08767c8ae9fd20f4d093138cd76d7a0ca))\n* **Proton VPN - Split tunneling rules:** skip unread uncategorized apps ([46fef3c](https://github.com/hxreborn/morphe-patches/commit/46fef3c2deaa6e6089706fdb9cd480b98f11bf76))\n\n### New Features\n\n* **AliExpress - Clone app:** install separate app with its own account ([e8790c1](https://github.com/hxreborn/morphe-patches/commit/e8790c149ad16f8fd2e64fd9259098c19ca6c2cb))\n* **Keepa - Amazon wishlist sync:** pick public list by pasting its link ([cf84045](https://github.com/hxreborn/morphe-patches/commit/cf8404528e0f8e78b469a51f4d0f96b9865a0494))\n* **Proton VPN:** Add split tunneling rule categories ([dc10c14](https://github.com/hxreborn/morphe-patches/commit/dc10c1457be547069161bda7e5481ce6f668ca4c))\n",
-          "prerelease": true
-        },
-        {
-          "tag": "v1.111.0-dev.1",
-          "publishedAt": "2026-12-23T12:57:55Z",
-          "url": "https://github.com/hxreborn/morphe-patches/releases/tag/v1.111.0-dev.1",
-          "changelog": "## [1.111.0-dev.1](https://github.com/hxreborn/morphe-patches/compare/v1.110.0...v1.111.0-dev.1) (2026-12-23)\n\n### Bug Fixes\n\n* **DeepSeek - Patches menu:** improve Simplified Chinese wording ([f5abf26](https://github.com/hxreborn/morphe-patches/commit/f5abf26340a1cc915fc62c49c54b226f7f20ca38))\n* **MovieBox TV - Fix quality selection:** play full episodes and films ([197987a](https://github.com/hxreborn/morphe-patches/commit/197987a082e87bf4e16d331da493ecff08c778bb))\n* **TradingView - Unlock chart features:** start replay at chosen date ([5c091cf](https://github.com/hxreborn/morphe-patches/commit/5c091cfe65b13cb0cfd6baa5135145fddbb2bc34)), closes [#1656](https://github.com/hxreborn/morphe-patches/issues/1656)\n\n### New Features\n\n* **DeepSeek:** swipe up at bottom of chat to start new one ([d8b532d](https://github.com/hxreborn/morphe-patches/commit/d8b532dc2ee7c2c717da746d2c2afa59a12fdaf8)), closes [#1655](https://github.com/hxreborn/morphe-patches/issues/1655)\n* **MovieBox - Unlock premium:** set your own download connection limit ([b889d9d](https://github.com/hxreborn/morphe-patches/commit/b889d9de95ff08b4726af5325851c34b735fb35a))\n* **Pepper - Hide Club popups:** keep deals in view after voting ([3995ede](https://github.com/hxreborn/morphe-patches/commit/3995edeb4155e2e26eaf4c16c8e84af590d51991))\n* **TradingView:** show Ultimate badge next to your username ([2083935](https://github.com/hxreborn/morphe-patches/commit/2083935ac781d980416ee17a7596442ca3680a07))\n",
           "prerelease": true
         }
       ]
