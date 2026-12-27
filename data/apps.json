@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T02:46:33Z",
+  "generatedAt": "2026-12-27T09:56:49Z",
   "source": {
     "owner": "Erlikx",
     "repo": "Builder-Morphe",
@@ -306,11 +306,18 @@
       "repo": "hoomans-morphe-patches",
       "label": "🎬 Hooman's Patches",
       "repoUrl": "https://github.com/arandomhooman/hoomans-morphe-patches",
-      "latestTag": "v1.56.1",
-      "latestPublishedAt": "2026-12-25T00:31:51Z",
-      "latestUrl": "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.56.1",
-      "changelog": "## [1.56.1](https://github.com/arandomhooman/hoomans-morphe-patches/compare/v1.56.0...v1.56.1) (2026-12-25)\n\n### 🐛 Bug Fixes\n\n* **bandlab:** keep the Retune button available ([30b0411](https://github.com/arandomhooman/hoomans-morphe-patches/commit/30b041152edf610ebfd314c5fb378d4099f91efb))\n* **poweramp:** import settings exported by the patched app ([3355551](https://github.com/arandomhooman/hoomans-morphe-patches/commit/335555166d3e6fe285b45813dc7c0a21bfccb823))\n",
+      "latestTag": "v1.56.2",
+      "latestPublishedAt": "2026-12-27T05:17:09Z",
+      "latestUrl": "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.56.2",
+      "changelog": "## [1.56.2](https://github.com/arandomhooman/hoomans-morphe-patches/compare/v1.56.1...v1.56.2) (2026-12-27)\n\n### 🐛 Bug Fixes\n\n* **poweramp:** keep output plugin callbacks on re-signed builds ([78cef05](https://github.com/arandomhooman/hoomans-morphe-patches/commit/78cef0529227ead9abbb58d2e5a41fa3bf491880))\n",
       "history": [
+        {
+          "tag": "v1.56.1",
+          "publishedAt": "2026-12-25T00:31:51Z",
+          "url": "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.56.1",
+          "changelog": "## [1.56.1](https://github.com/arandomhooman/hoomans-morphe-patches/compare/v1.56.0...v1.56.1) (2026-12-25)\n\n### 🐛 Bug Fixes\n\n* **bandlab:** keep the Retune button available ([30b0411](https://github.com/arandomhooman/hoomans-morphe-patches/commit/30b041152edf610ebfd314c5fb378d4099f91efb))\n* **poweramp:** import settings exported by the patched app ([3355551](https://github.com/arandomhooman/hoomans-morphe-patches/commit/335555166d3e6fe285b45813dc7c0a21bfccb823))\n",
+          "prerelease": false
+        },
         {
           "tag": "v1.56.0",
           "publishedAt": "2026-12-24T23:37:15Z",
@@ -330,13 +337,6 @@
           "publishedAt": "2026-12-17T05:30:11Z",
           "url": "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.54.0",
           "changelog": "## [1.54.0](https://github.com/arandomhooman/hoomans-morphe-patches/compare/v1.53.0...v1.54.0) (2026-12-17)\n\n### 🐛 Bug Fixes\n\n* **tumblr:** stop blog search crash from filtered ads ([4007c1c](https://github.com/arandomhooman/hoomans-morphe-patches/commit/4007c1c3f60bc60fdd15d5801eb0dc2a2fe4ebfc))\n* **twitch:** default to as.luminous.dev proxy ([c907cbd](https://github.com/arandomhooman/hoomans-morphe-patches/commit/c907cbd4cd4862b026f1724e1bae56318d20199d))\n\n### ✨ New Features\n\n* **webtoon:** support 26.102.1 and 26.121.2 ([12a72fe](https://github.com/arandomhooman/hoomans-morphe-patches/commit/12a72fe9a575fb40fe832ff51ca516f9878e3294))\n",
-          "prerelease": false
-        },
-        {
-          "tag": "v1.53.0",
-          "publishedAt": "2026-09-21T00:23:19Z",
-          "url": "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.53.0",
-          "changelog": "## [1.53.0](https://github.com/arandomhooman/hoomans-morphe-patches/compare/v1.52.1...v1.53.0) (2026-09-21)\n\n### ✨ New Features\n\n* **twitch:** add custom proxy URL option ([1b6c1c1](https://github.com/arandomhooman/hoomans-morphe-patches/commit/1b6c1c12aa748bdcb53afa8a3f61ec549a1ad0e3))\n",
           "prerelease": false
         }
       ]
