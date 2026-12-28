@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T21:18:06Z",
+  "generatedAt": "2026-12-28T01:31:09Z",
   "source": {
     "owner": "Erlikx",
     "repo": "Builder-Morphe",
@@ -186,11 +186,25 @@
       "repo": "morphe-patches",
       "label": "⚡ Rushiranpise",
       "repoUrl": "https://github.com/rushiranpise/morphe-patches",
-      "latestTag": "v1.24.0",
-      "latestPublishedAt": "2026-12-16T17:57:20Z",
-      "latestUrl": "https://github.com/rushiforai/morphe-patches/releases/tag/v1.24.0",
-      "changelog": "## [1.24.0](https://github.com/rushiforai/morphe-patches/compare/v1.23.1...v1.24.0) (2026-12-16)\n\n### 🐛 Bug Fixes\n\n* **Blek:** bypass unsupported version dialog ([7bb8057](https://github.com/rushiforai/morphe-patches/commit/7bb8057d0f1fc1c4260fa630160ac8d660fe4093))\n* **flightradar24:** support 11.16.1 ([b4c0d92](https://github.com/rushiforai/morphe-patches/commit/b4c0d92d1273cfc0479c6fb6cb2dfbdf3835749d)), closes [#1301](https://github.com/rushiforai/morphe-patches/issues/1301)\n* **Google Photos:** Hide \"Uncertified device\" dialog ([3736f83](https://github.com/rushiforai/morphe-patches/commit/3736f83762cfb60524ce5ca3dd2d0128ac30751d))\n* Merge pull request [#1304](https://github.com/rushiforai/morphe-patches/issues/1304) from rushiforai/dev ([95b5f5a](https://github.com/rushiforai/morphe-patches/commit/95b5f5a06410f621fd63dea7093ce3b57a4b55e7))\n\n### ✨ New Features\n\n* **life360:** support 26.45.0 (2945440) ([db62a6a](https://github.com/rushiforai/morphe-patches/commit/db62a6a70454d17efa27c2a2b464b53586bf8b74))\n",
+      "latestTag": "v1.25.0",
+      "latestPublishedAt": "2026-12-28T01:12:09Z",
+      "latestUrl": "https://github.com/rushiforai/morphe-patches/releases/tag/v1.25.0",
+      "changelog": "## [1.25.0](https://github.com/rushiforai/morphe-patches/compare/v1.24.0...v1.25.0) (2026-12-28)\n\n### 🐛 Bug Fixes\n\n* **batteryguru:** support 2.5.1.5 ([168dee8](https://github.com/rushiforai/morphe-patches/commit/168dee868de2253745aa6e21a4f117dbcd302ae9))\n* **microg:** Rename \"GmsCore support\" patch to \"MicroG support\" ([9d7c28f](https://github.com/rushiforai/morphe-patches/commit/9d7c28f79242423fa8ac62c1ba98d385fbf238ff))\n\n### ✨ New Features\n\n* **life360:** support 26.48.0 (2966390) ([d0f5d63](https://github.com/rushiforai/morphe-patches/commit/d0f5d637dff1069437c464923db42a40c101c00a))\n* **microg:** Use Morphe MicroG 8.0 with package name `app.morphe.android.gms` ([3a97e31](https://github.com/rushiforai/morphe-patches/commit/3a97e312d73b2c341860073353b8090b0f57d53e))\n",
       "history": [
+        {
+          "tag": "v1.25.0-dev.1",
+          "publishedAt": "2026-12-28T00:34:38Z",
+          "url": "https://github.com/rushiforai/morphe-patches/releases/tag/v1.25.0-dev.1",
+          "changelog": "## [1.25.0-dev.1](https://github.com/rushiforai/morphe-patches/compare/v1.24.0...v1.25.0-dev.1) (2026-12-28)\n\n### 🐛 Bug Fixes\n\n* **batteryguru:** support 2.5.1.5 ([c640267](https://github.com/rushiforai/morphe-patches/commit/c6402678036515bfafa0e76f19509f9a06a9eb07))\n* **microg:** Rename \"GmsCore support\" patch to \"MicroG support\" ([1adac18](https://github.com/rushiforai/morphe-patches/commit/1adac1870f63ee430bee454156cb4ae3df87ccfd))\n\n### ✨ New Features\n\n* **microg:** Use Morphe MicroG 8.0 with package name `app.morphe.android.gms` ([b1dab6c](https://github.com/rushiforai/morphe-patches/commit/b1dab6c7f1bcf1d6decde1f7f53817a866f22869))\n",
+          "prerelease": true
+        },
+        {
+          "tag": "v1.24.0",
+          "publishedAt": "2026-12-16T17:57:20Z",
+          "url": "https://github.com/rushiforai/morphe-patches/releases/tag/v1.24.0",
+          "changelog": "## [1.24.0](https://github.com/rushiforai/morphe-patches/compare/v1.23.1...v1.24.0) (2026-12-16)\n\n### 🐛 Bug Fixes\n\n* **Blek:** bypass unsupported version dialog ([7bb8057](https://github.com/rushiforai/morphe-patches/commit/7bb8057d0f1fc1c4260fa630160ac8d660fe4093))\n* **flightradar24:** support 11.16.1 ([b4c0d92](https://github.com/rushiforai/morphe-patches/commit/b4c0d92d1273cfc0479c6fb6cb2dfbdf3835749d)), closes [#1301](https://github.com/rushiforai/morphe-patches/issues/1301)\n* **Google Photos:** Hide \"Uncertified device\" dialog ([3736f83](https://github.com/rushiforai/morphe-patches/commit/3736f83762cfb60524ce5ca3dd2d0128ac30751d))\n* Merge pull request [#1304](https://github.com/rushiforai/morphe-patches/issues/1304) from rushiforai/dev ([95b5f5a](https://github.com/rushiforai/morphe-patches/commit/95b5f5a06410f621fd63dea7093ce3b57a4b55e7))\n\n### ✨ New Features\n\n* **life360:** support 26.45.0 (2945440) ([db62a6a](https://github.com/rushiforai/morphe-patches/commit/db62a6a70454d17efa27c2a2b464b53586bf8b74))\n",
+          "prerelease": false
+        },
         {
           "tag": "v1.24.0-dev.1",
           "publishedAt": "2026-12-15T18:33:54Z",
@@ -203,20 +217,6 @@
           "publishedAt": "2026-12-15T18:29:29Z",
           "url": "https://github.com/rushiforai/morphe-patches/releases/tag/v1.23.2-dev.1",
           "changelog": "## [1.23.2-dev.1](https://github.com/rushiforai/morphe-patches/compare/v1.23.1...v1.23.2-dev.1) (2026-12-15)\n\n### 🐛 Bug Fixes\n\n* **Blek:** bypass unsupported version dialog ([7bb8057](https://github.com/rushiforai/morphe-patches/commit/7bb8057d0f1fc1c4260fa630160ac8d660fe4093))\n* **flightradar24:** support 11.16.1 ([b4c0d92](https://github.com/rushiforai/morphe-patches/commit/b4c0d92d1273cfc0479c6fb6cb2dfbdf3835749d)), closes [#1301](https://github.com/rushiforai/morphe-patches/issues/1301)\n* **Google Photos:** Hide \"Uncertified device\" dialog ([3736f83](https://github.com/rushiforai/morphe-patches/commit/3736f83762cfb60524ce5ca3dd2d0128ac30751d))\n",
-          "prerelease": true
-        },
-        {
-          "tag": "v1.23.1",
-          "publishedAt": "2026-10-28T18:16:06Z",
-          "url": "https://github.com/rushiforai/morphe-patches/releases/tag/v1.23.1",
-          "changelog": "## [1.23.1](https://github.com/rushiranpise/morphe-patches/compare/v1.23.0...v1.23.1) (2026-10-28)\n\n### 🐛 Bug Fixes\n\n* **batteryguru:** support 2.5.0.9 ([3e2f1b7](https://github.com/rushiranpise/morphe-patches/commit/3e2f1b79993124503586ad1b51321b64071863f7))\n* **batterypods:** support 8.32 and suppress ads ([4a10a24](https://github.com/rushiranpise/morphe-patches/commit/4a10a24c39b4088bec36767146841c34eee4d0a9))\n",
-          "prerelease": false
-        },
-        {
-          "tag": "v1.23.1-dev.1",
-          "publishedAt": "2026-10-25T13:21:08Z",
-          "url": "https://github.com/rushiforai/morphe-patches/releases/tag/v1.23.1-dev.1",
-          "changelog": "## [1.23.1-dev.1](https://github.com/rushiranpise/morphe-patches/compare/v1.23.0...v1.23.1-dev.1) (2026-10-25)\n\n### 🐛 Bug Fixes\n\n* **batteryguru:** support 2.5.0.9 ([3e2f1b7](https://github.com/rushiranpise/morphe-patches/commit/3e2f1b79993124503586ad1b51321b64071863f7))\n* **batterypods:** support 8.32 and suppress ads ([4a10a24](https://github.com/rushiranpise/morphe-patches/commit/4a10a24c39b4088bec36767146841c34eee4d0a9))\n",
           "prerelease": true
         }
       ]
@@ -346,11 +346,18 @@
       "repo": "Gboard-patches",
       "label": "⌨️ JasonWu Gboard",
       "repoUrl": "https://github.com/jasonwu1994/Gboard-patches",
-      "latestTag": "v5.2.1-dev.1",
-      "latestPublishedAt": "2026-12-27T00:21:24Z",
-      "latestUrl": "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.1-dev.1",
-      "changelog": "### 🐛 Bug Fixes\n\n* **Gboard:** **Select all when nothing is selected**: fix an issue where copying or cutting in some apps would only select all text on the first attempt, requiring a second attempt to actually copy or cut. ([#312](https://github.com/jasonwu1994/Gboard-patches/issues/312))\n  * Applies to toolbar buttons, long-press shortcuts, and globe-key drag gestures.\n  * Pending copy or cut actions are now canceled if you switch input fields, change the selection, or perform another editing action, preventing unintended changes.\n\n### 🐛 修復\n\n* **Gboard:** **未選取時自動全選**：修復在部分應用程式中，首次執行複製或剪下時只會全選文字，需要再次操作才能完成複製或剪下的問題。([#312](https://github.com/jasonwu1994/Gboard-patches/issues/312))\n  * 適用於工具列按鈕、長按快捷鍵及地球鍵拖曳操作。\n  * 切換輸入框、變更選取內容或執行其他編輯操作時，會自動取消尚未執行的複製或剪下操作，避免誤操作。\n",
+      "latestTag": "v5.3.0-dev.2",
+      "latestPublishedAt": "2026-12-28T00:00:52Z",
+      "latestUrl": "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.3.0-dev.2",
+      "changelog": "### ✨ New Features\n\n* **Gboard:** expand **Simple Calculator** with more supported expressions, higher precision, and improved suggestions. ([#313](https://github.com/jasonwu1994/Gboard-patches/issues/313))\n  * Support percentages and consecutive discounts, such as `350×15%` and `100-10%-10%`.\n  * Support powers (`^`, `**`), squares (`²`), cubes (`³`), square roots (`√`), pi (`π`), and implicit multiplication such as `2π` and `3(2+5)`.\n  * Support full-width numbers and operators, thousands separators, scientific notation, and additional multiplication symbols (`⋅`, `x`, `X`).\n  * Increase result precision from 3 to 6 decimal places for displayed, copied, and inserted answers. Very small nonzero results now use scientific notation instead of rounding to zero.\n  * Improve expression recognition after regular text and punctuation. Complete dates are ignored unless followed by `=` or `＝`.\n  * Add a **×** button to dismiss the current calculator suggestion without changing the input or disabling the calculator.\n  * Refine the suggestion layout with smaller rounded corners, balanced vertical spacing, and more room for long answers.\n  * Add a searchable **Supported range and limits** page with 11 topics and 28 examples, available in all 13 built-in languages.\n  * Reduce unnecessary calculations, editor reads, and suggestion redraws during typing.\n\n### 🐛 Bug Fixes\n\n* **Gboard:** **Simple Calculator**: fix an issue where quickly tapping a long expression could fail to insert the result.\n* **Gboard:** prevent calculator results from being appended when an app rejects text deletion or the input field changes.\n* **Gboard:** prevent calculator suggestions from reading password fields or using incomplete text returned by some apps.\n* **Gboard:** fix patching failures (`Helper assembler already supplied exception metadata`) affecting **Advanced Voice Typing** and other patches on **Morphe Manager 2.14.0-dev.1** (which bundles **Morphe Patcher 2.10.0-dev.1**). ([#320](https://github.com/jasonwu1994/Gboard-patches/issues/320))\n  * Automatically handle exception metadata provided by newer versions of Morphe Patcher while maintaining backward compatibility with earlier versions.\n* **Gboard:** **Clipboard Enhancements**: fix an issue where newly copied items would no longer appear in the **Recent** section and Gboard could crash when pinning additional items after exceeding 100 pinned items. ([#317](https://github.com/jasonwu1994/Gboard-patches/issues/317))\n  * **Max count** now applies exclusively to unpinned items. Pinned items no longer count toward this limit.\n  * Fix an issue where automatic clipboard cleanup could unexpectedly delete pinned items.\n  * Applies to all **Max count** options, including **100 (Default)**, **Custom**, and **Infinite**.\n\n### ✨ 新功能\n\n* **Gboard:** 擴充**簡易計算機**，支援更多算式、提高計算結果精度，並改善推薦列的操作體驗。([#313](https://github.com/jasonwu1994/Gboard-patches/issues/313))\n  * 支援百分比與連續折扣，例如 `350×15%`、`100-10%-10%`。\n  * 支援次方（`^`、`**`）、平方（`²`）、立方（`³`）、平方根（`√`）、圓周率（`π`）及隱式乘法，例如 `2π`、`3(2+5)`。\n  * 支援全形數字與運算符號、千分位、科學記號及更多乘法符號（`⋅`、`x`、`X`）。\n  * 顯示、複製及輸入的計算結果從最多 3 位小數提高至 6 位。極小的非零結果會以科學記號顯示，避免四捨五入後變成零。\n  * 改善一般文字及標點符號後的算式辨識。完整日期不會自動觸發計算，除非在末尾加上 `=` 或 `＝`。\n  * 新增 **×** 關閉按鈕，可暫時移除目前的計算機推薦列，不影響輸入內容，也不會停用計算機。\n  * 調整推薦列的圓角與上下留白，並為較長的計算結果保留更多顯示空間。\n  * 新增可搜尋的**支援範圍與限制**說明頁，提供 11 個主題及 28 組算式範例，支援全部 13 種內建語言。\n  * 最佳化輸入時的效能，減少不必要的計算、輸入框文字讀取及推薦列重繪。\n\n### 🐛 修復\n\n* **Gboard:** **簡易計算機**：修復快速點擊較長的算式時，可能無法輸入計算結果的問題。\n* **Gboard:** 修復部分應用程式拒絕刪除文字或切換輸入框時，可能將計算結果直接附加至原文的問題。\n* **Gboard:** 避免簡易計算機讀取密碼欄位，或使用部分應用程式回傳的不完整文字進行計算。\n* **Gboard:** 修復在 **Morphe Manager 2.14.0-dev.1**（內建 **Morphe Patcher 2.10.0-dev.1**）上套用**進階語音輸入**及其他補丁時，可能發生修補失敗（`Helper assembler already supplied exception metadata`）的問題。([#320](https://github.com/jasonwu1994/Gboard-patches/issues/320))\n  * 自動處理新版 Morphe Patcher 提供的例外處理資訊，同時維持與舊版的相容性。\n* **Gboard:** **剪貼簿增強**：修復釘選項目超過 100 筆後，新複製的內容無法顯示於**最近使用**區域，且繼續釘選項目時可能導致 Gboard 閃退的問題。([#317](https://github.com/jasonwu1994/Gboard-patches/issues/317))\n  *\n\n…",
       "history": [
+        {
+          "tag": "v5.2.1-dev.1",
+          "publishedAt": "2026-12-27T00:21:24Z",
+          "url": "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.1-dev.1",
+          "changelog": "### 🐛 Bug Fixes\n\n* **Gboard:** **Select all when nothing is selected**: fix an issue where copying or cutting in some apps would only select all text on the first attempt, requiring a second attempt to actually copy or cut. ([#312](https://github.com/jasonwu1994/Gboard-patches/issues/312))\n  * Applies to toolbar buttons, long-press shortcuts, and globe-key drag gestures.\n  * Pending copy or cut actions are now canceled if you switch input fields, change the selection, or perform another editing action, preventing unintended changes.\n\n### 🐛 修復\n\n* **Gboard:** **未選取時自動全選**：修復在部分應用程式中，首次執行複製或剪下時只會全選文字，需要再次操作才能完成複製或剪下的問題。([#312](https://github.com/jasonwu1994/Gboard-patches/issues/312))\n  * 適用於工具列按鈕、長按快捷鍵及地球鍵拖曳操作。\n  * 切換輸入框、變更選取內容或執行其他編輯操作時，會自動取消尚未執行的複製或剪下操作，避免誤操作。\n",
+          "prerelease": true
+        },
         {
           "tag": "v5.2.0",
           "publishedAt": "2026-12-26T10:40:14Z",
@@ -371,13 +378,6 @@
           "url": "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.1",
           "changelog": "### 🐛 Bug Fixes\n\n* **Gboard:** **Backup & Restore**: fix the clipboard suggestion no longer appearing above the keyboard after importing **Gboard settings** from a Gboard personal data backup.\n  * Exported Gboard settings no longer include the time of the last clipboard suggestion you tapped, so a backup can't hide clips you copy later.\n  * If clipboard suggestions are already missing, import a backup again with **Gboard settings** selected, then tap **Restart Gboard** on the result page. Older backups that still contain this time work too.\n\n### 🐛 修復\n\n* **Gboard:** **備份與還原**：修復從 Gboard 個人化資料備份匯入 **Gboard 設定**後，鍵盤上方不再出現剪貼簿建議的問題。\n  * 匯出的 Gboard 設定不再包含上次點選剪貼簿建議的時間，備份不會再擋住之後複製的內容。\n  * 如果剪貼簿建議已經不見，重新匯入一次備份並勾選 **Gboard 設定**，再按結果頁的**重新啟動 Gboard** 即可恢復；仍含這個時間的舊備份也可以使用。\n",
           "prerelease": false
-        },
-        {
-          "tag": "v5.1.1-dev.1",
-          "publishedAt": "2026-12-21T03:03:42Z",
-          "url": "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.1-dev.1",
-          "changelog": "### 🐛 Bug Fixes\n\n* **Gboard:** **Backup & Restore**: fix the clipboard suggestion no longer appearing above the keyboard after importing **Gboard settings** from a Gboard personal data backup.\n  * Exported Gboard settings no longer include the time of the last clipboard suggestion you tapped, so a backup can't hide clips you copy later.\n  * If clipboard suggestions are already missing, import a backup again with **Gboard settings** selected, then tap **Restart Gboard** on the result page. Older backups that still contain this time work too.\n\n### 🐛 修復\n\n* **Gboard:** **備份與還原**：修復從 Gboard 個人化資料備份匯入 **Gboard 設定**後，鍵盤上方不再出現剪貼簿建議的問題。\n  * 匯出的 Gboard 設定不再包含上次點選剪貼簿建議的時間，備份不會再擋住之後複製的內容。\n  * 如果剪貼簿建議已經不見，重新匯入一次備份並勾選 **Gboard 設定**，再按結果頁的**重新啟動 Gboard** 即可恢復；仍含這個時間的舊備份也可以使用。\n",
-          "prerelease": true
         }
       ]
     },
